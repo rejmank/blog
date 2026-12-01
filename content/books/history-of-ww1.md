@@ -1,5 +1,5 @@
 ---
-title: Adventures in Time:\ The First World War by Dominic Sandbrook
+title: Adventures in Time: The First World War by Dominic Sandbrook
 author:
 - Rejman Jiří
 tags:
