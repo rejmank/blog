@@ -3,7 +3,7 @@ title: Kriegel by Martin Groman
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 - czech history
 - comunissm
 categories:

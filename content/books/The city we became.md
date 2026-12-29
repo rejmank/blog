@@ -3,7 +3,7 @@ title: The city we bacame by N.K. Jemissin
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 - classics
 - humour
 draft: false

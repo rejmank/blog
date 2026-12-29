@@ -3,7 +3,7 @@ title: Illiad by Homer
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 - classics
 categories:
 - category1

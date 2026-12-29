@@ -3,7 +3,7 @@ title: Troy by Stephen Fry
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 - classics
 - humour
 categories:

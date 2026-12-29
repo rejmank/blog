@@ -3,7 +3,7 @@ title: Sudetenland by Leoš Kýša
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 - fiction
 categories:
 - category1

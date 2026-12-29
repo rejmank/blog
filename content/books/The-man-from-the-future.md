@@ -3,7 +3,7 @@ title: 'The Man from the Future: The Visionary Ideas of John von Neumann by Anan
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 - biography
 - Physics
 draft: false

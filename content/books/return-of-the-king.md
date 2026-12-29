@@ -3,7 +3,7 @@ title: 'Return of a King: The Battle for Afghanistan by William Dalrymple'
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 categories:
 - category1
 draft: false

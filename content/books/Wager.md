@@ -3,7 +3,7 @@ title: Wager by David Grann
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 - classics
 - humour
 categories:

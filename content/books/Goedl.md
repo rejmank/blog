@@ -3,7 +3,7 @@ title: 'Journey to the Edge of Reason: The Life of Kurt Gödel by Stephen Budian
 author:
 - Rejman Jiří
 tags:
-- histoty
+- history
 - classics
 - humour
 categories:
