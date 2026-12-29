@@ -86,3 +86,6 @@ This writeup was created for two reasons. First one is to get my workflwo from m
 ## Whisper
 
 ## Working on a turbo trainer
+
+## Dots
+Primary reason is to get a daily update from the places I need
